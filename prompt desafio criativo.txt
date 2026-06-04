@@ -1,0 +1,6 @@
+Quero que a IA gere uma lista de tópicos visando criar conteúdo para venda online em formatos de e-books e apostilas.
+Os tópicos devem ser para iniciantes e baseados em demandas atuais. 
+Devem ser descrito no formato de bullet points e dar exemplos. Evite tópicos técnicos e complexos
+
+
+.
