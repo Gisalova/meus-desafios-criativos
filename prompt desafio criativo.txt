@@ -1,6 +1,8 @@
-Quero que a IA gere uma lista de tópicos visando criar conteúdo para venda online em formatos de e-books e apostilas.
-Os tópicos devem ser para iniciantes e baseados em demandas atuais. 
-Devem ser descrito no formato de bullet points e dar exemplos. Evite tópicos técnicos e complexos
+Quero que a IA gere um plano de marketing para um cliente que já tem um produto no mercado e 
+gostaria de expandir as vendas para padarias.O produto é um refrigerante. 
+O plano de marketing deve ser baseado em estudo de casos reais.
+Deve ser descrito em tópicos e evitar termos complexos.
+
 
 
 .
